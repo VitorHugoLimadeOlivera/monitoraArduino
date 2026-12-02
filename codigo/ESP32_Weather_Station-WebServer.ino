@@ -15,11 +15,11 @@ DHT dht(DHTPIN, DHTTYPE);
 #define TRIG_PIN 26
 #define ECHO_PIN 27 // Corrigido: movido do GPIO 32 para evitar conflito com o DHT22
 
-const char* ssid = WIFI_SSID;
-const char* password = WIFI_PASSWORD;
+const char* ssid = "Academico";
+const char* password = "AcaPass@177";
 
-unsigned long channelNumber = THINGSPEAK_CHANNEL;
-const char* writeAPIKey = THINGSPEAK_WRITE_KEY;
+unsigned long channelNumber = 3586211;
+const char* writeAPIKey = "94N36YI0LIIS7R2Y";
 
 WiFiClient client;
 
